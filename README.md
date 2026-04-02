@@ -162,9 +162,9 @@ This project was both challenging and rewarding, pushing my skills in state mana
 
 ## **Contact Information**
 
-- Author: Md Hamid   
-- Email: mdhamid8320@gmail.com  
-- LinkedIn: [Md Hamid](https://www.linkedin.com/in/mdhamid801/)  
+- Author: Pushpank  
+- Email: pushpankgarg5660@gmail.com
+- LinkedIn: [https://www.linkedin.com/in/pushpank-garg-79193b2ba?utm_source=share\&utm_campaign=share_via\&utm_content=profile\&utm_medium=android_app)  
 
 
 ---
